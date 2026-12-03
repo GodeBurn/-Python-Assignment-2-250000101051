@@ -15,6 +15,5 @@ def main():
     print(f"True or False and False  = {expr5}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

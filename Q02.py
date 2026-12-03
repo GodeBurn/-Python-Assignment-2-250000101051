@@ -20,6 +20,5 @@ def main():
     print(f"Modulus ({dividend} % {divisor}): {modulus}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

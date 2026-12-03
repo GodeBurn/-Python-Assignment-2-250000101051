@@ -21,6 +21,5 @@ def main():
     print(f"Sum of digits: {digit_sum}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

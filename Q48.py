@@ -17,6 +17,5 @@ def main():
         print(f"{target} was not found in the list.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

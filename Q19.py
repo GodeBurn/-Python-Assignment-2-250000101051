@@ -14,6 +14,5 @@ def main():
     print(f"list1 == list2     : {list1 == list2}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

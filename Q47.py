@@ -10,6 +10,5 @@ def main():
             print(f"Processing number: {num}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

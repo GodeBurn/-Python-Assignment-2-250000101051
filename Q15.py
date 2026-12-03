@@ -14,6 +14,5 @@ def main():
     print(f"{a} ^ {b} (Bitwise XOR) = {a ^ b}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

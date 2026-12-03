@@ -20,6 +20,5 @@ def main():
     print(f"Number of digits in {num}: {count}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

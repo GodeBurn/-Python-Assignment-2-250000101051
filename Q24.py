@@ -20,6 +20,5 @@ def main():
     print(f"The greatest number is {greatest}.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

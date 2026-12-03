@@ -17,6 +17,5 @@ def main():
     print(f"{num} >> {shift} (Right Shift) = {num >> shift}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

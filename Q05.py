@@ -15,6 +15,5 @@ def main():
     print(f"Cube of {num}: {cube}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

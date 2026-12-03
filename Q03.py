@@ -20,6 +20,5 @@ def main():
     print(f"Remainder: {remainder}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

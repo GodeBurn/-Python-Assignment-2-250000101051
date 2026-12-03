@@ -30,6 +30,5 @@ def main():
     print(f"Marks: {marks} -> Grade: {grade}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

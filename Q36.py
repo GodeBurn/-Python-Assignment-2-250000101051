@@ -23,6 +23,5 @@ def main():
     print(f"Reversed integer: {reversed_num}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

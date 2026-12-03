@@ -13,6 +13,5 @@ def main():
         print(f"{num} x {i:2} = {num * i}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

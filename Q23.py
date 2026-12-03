@@ -17,6 +17,5 @@ def main():
         print("Both numbers are equal.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

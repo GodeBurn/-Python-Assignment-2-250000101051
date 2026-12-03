@@ -23,6 +23,5 @@ def main():
     print(f"Total electricity bill for {units} units: Rs. {bill:.2f}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

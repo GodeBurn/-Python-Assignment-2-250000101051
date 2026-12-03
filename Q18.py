@@ -14,6 +14,5 @@ def main():
     print(f"'{item}' not in fruits: {item not in fruits}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

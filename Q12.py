@@ -17,6 +17,5 @@ def main():
     print(f"not ({a} > 0)           : {not cond1}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

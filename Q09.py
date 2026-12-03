@@ -13,6 +13,5 @@ def main():
     print(f"Last digit of {num}: {last_digit}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

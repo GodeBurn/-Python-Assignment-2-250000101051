@@ -14,6 +14,5 @@ def main():
         print(f"{num} does not lie between 10 and 100.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

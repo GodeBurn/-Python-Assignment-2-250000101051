@@ -19,6 +19,5 @@ def main():
     print(f"Sum of first {n} natural numbers: {total}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

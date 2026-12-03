@@ -14,6 +14,5 @@ def main():
         print(f"{num} is not divisible by both 5 and 11.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

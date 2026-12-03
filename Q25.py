@@ -18,6 +18,5 @@ def main():
         print(f"{year} is not a Leap Year.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

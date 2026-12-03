@@ -14,6 +14,5 @@ def main():
         print(f"'{char}' is a Consonant.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

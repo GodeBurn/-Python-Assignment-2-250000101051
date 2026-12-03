@@ -19,6 +19,5 @@ def main():
         print("Division: Undefined (cannot divide by zero)")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

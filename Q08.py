@@ -18,6 +18,5 @@ def main():
     print(f"After swapping: a = {a}, b = {b}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

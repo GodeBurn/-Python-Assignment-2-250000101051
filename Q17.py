@@ -14,6 +14,5 @@ def main():
         print(f"{num} is Odd.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

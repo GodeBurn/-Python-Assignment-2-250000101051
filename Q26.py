@@ -18,6 +18,5 @@ def main():
         print(f"You are not eligible to vote. Wait {18 - age} more year(s).")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

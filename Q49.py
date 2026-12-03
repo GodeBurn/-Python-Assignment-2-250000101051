@@ -20,6 +20,5 @@ def main():
         print("While loop completed normally without break.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

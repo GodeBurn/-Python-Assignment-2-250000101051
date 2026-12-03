@@ -20,6 +20,5 @@ def main():
     print(f"Floor Division ({num1} // {num2}): {floor_div}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 
